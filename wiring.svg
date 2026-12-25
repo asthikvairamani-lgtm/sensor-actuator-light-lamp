@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="465" viewBox="0 0 900 465" role="img" aria-labelledby="title desc">
+  <title id="title">Arduino Uno light sensor and LED wiring</title>
+  <desc id="desc">Connect 5 V through an LDR to A0. Connect A0 through a 10 kilohm resistor to GND. Connect D9 to the LED anode, then the LED cathode through a 220 ohm resistor to GND. Both ground connections go to the Uno GND.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b56816"/>
+    </marker>
+  </defs>
+  <rect width="900" height="465" rx="18" fill="#f5f7fa"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172b42">
+    <text x="30" y="39" font-size="24" font-weight="bold">Light-controlled LED</text>
+    <text x="30" y="62" font-size="14" fill="#485c70">Arduino Uno · 5 V wiring schematic</text>
+    <rect x="28" y="82" width="410" height="332" rx="12" fill="white" stroke="#c9d4df"/>
+    <rect x="462" y="82" width="410" height="332" rx="12" fill="white" stroke="#c9d4df"/>
+    <text x="48" y="110" font-size="17" font-weight="bold">Sensor voltage divider</text>
+    <text x="482" y="110" font-size="17" font-weight="bold">LED output</text>
+    <g stroke="#247280" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M166 145 V166 M166 207 V235 H330 M166 235 V260 M166 301 V345"/>
+      <path d="M149 345 H183 M154 352 H178 M160 359 H172"/>
+      <path d="M596 145 V169 M596 207 V260 M596 301 V345"/>
+      <path d="M579 345 H613 M584 352 H608 M590 359 H602"/>
+    </g>
+    <g stroke="#172b42" stroke-width="2.5" fill="#eaf1f5">
+      <rect x="155" y="166" width="22" height="41" rx="2"/>
+      <rect x="155" y="260" width="22" height="41" rx="2"/>
+      <path d="M584 169 L608 169 L596 195 Z" fill="#eaf1f5"/>
+      <path d="M583 199 H609 M596 195 V199 M596 199 V207" fill="none"/>
+      <rect x="585" y="260" width="22" height="41" rx="2"/>
+    </g>
+    <g stroke="#b56816" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M120 170 L149 181"/>
+      <path d="M115 185 L145 196"/>
+      <path d="M611 180 L632 162"/>
+      <path d="M614 192 L638 173"/>
+    </g>
+    <g fill="#247280">
+      <circle cx="166" cy="145" r="4"/>
+      <circle cx="166" cy="235" r="5"/>
+      <circle cx="330" cy="235" r="4"/>
+      <circle cx="596" cy="145" r="4"/>
+    </g>
+    <g font-size="15">
+      <text x="166" y="137" text-anchor="middle" font-weight="bold">5V</text>
+      <text x="192" y="184" font-weight="bold">LDR</text>
+      <text x="192" y="202" fill="#485c70" font-size="13">Light sensor</text>
+      <text x="330" y="224" text-anchor="middle" font-weight="bold">A0</text>
+      <text x="192" y="284" font-weight="bold">10 kΩ</text>
+      <text x="166" y="382" text-anchor="middle" font-weight="bold">GND</text>
+      <text x="596" y="137" text-anchor="middle" font-weight="bold">D9</text>
+      <text x="651" y="194" font-weight="bold">LED</text>
+      <text x="651" y="214" fill="#485c70" font-size="13">Anode toward D9</text>
+      <text x="622" y="284" font-weight="bold">220 Ω</text>
+      <text x="596" y="382" text-anchor="middle" font-weight="bold">GND</text>
+    </g>
+    <text x="30" y="443" font-size="14" fill="#485c70">Both GND points connect to the same Arduino GND. Disconnect USB before wiring.</text>
+  </g>
+</svg>
